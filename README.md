@@ -1,2 +1,2 @@
 # python-interpreter
-a python interpreter build in c
+a python interpreter built in c
